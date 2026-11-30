@@ -1,0 +1,66 @@
+[
+ {
+  "train_seed": 10,
+  "training_share_right": 0.744,
+  "runs": [
+   {
+    "sample_seed": 1,
+    "share_right": 0.754
+   },
+   {
+    "sample_seed": 2,
+    "share_right": 0.761
+   },
+   {
+    "sample_seed": 3,
+    "share_right": 0.772
+   },
+   {
+    "sample_seed": 4,
+    "share_right": 0.744
+   },
+   {
+    "sample_seed": 5,
+    "share_right": 0.776
+   }
+  ],
+  "pooled_share_right": 0.7615,
+  "pooled_interval_95": [
+   0.753,
+   0.7698
+  ],
+  "legible": 9954
+ },
+ {
+  "train_seed": 11,
+  "training_share_right": 0.744,
+  "runs": [
+   {
+    "sample_seed": 1,
+    "share_right": 0.762
+   },
+   {
+    "sample_seed": 2,
+    "share_right": 0.76
+   },
+   {
+    "sample_seed": 3,
+    "share_right": 0.782
+   },
+   {
+    "sample_seed": 4,
+    "share_right": 0.771
+   },
+   {
+    "sample_seed": 5,
+    "share_right": 0.768
+   }
+  ],
+  "pooled_share_right": 0.7685,
+  "pooled_interval_95": [
+   0.7601,
+   0.7766
+  ],
+  "legible": 9981
+ }
+]
