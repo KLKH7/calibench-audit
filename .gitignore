@@ -1,0 +1,12 @@
+.env
+.venv/
+upstream/
+__pycache__/
+spinner/
+local/models/
+local/sdcpp/
+local/rollouts/
+toy/data/
+toy/results/*.safetensors
+toy/results/*.npy
+toy/results/*.npz

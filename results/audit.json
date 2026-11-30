@@ -1,0 +1,322 @@
+{
+ "mntv": {
+  "wan": 0.578,
+  "seedance": 0.391,
+  "happyhorse": 0.54,
+  "veo31": 0.651,
+  "runway45": 0.483,
+  "cosmos3_super": 0.631
+ },
+ "rank": {
+  "wan": 4,
+  "seedance": 1,
+  "happyhorse": 3,
+  "veo31": 6,
+  "runway45": 2,
+  "cosmos3_super": 5
+ },
+ "parts": {
+  "wan": {
+   "illegible": 0.257,
+   "miscalibrated_when_legible": 0.321,
+   "share_illegible": 0.445
+  },
+  "seedance": {
+   "illegible": 0.219,
+   "miscalibrated_when_legible": 0.172,
+   "share_illegible": 0.56
+  },
+  "happyhorse": {
+   "illegible": 0.243,
+   "miscalibrated_when_legible": 0.297,
+   "share_illegible": 0.45
+  },
+  "veo31": {
+   "illegible": 0.378,
+   "miscalibrated_when_legible": 0.273,
+   "share_illegible": 0.581
+  },
+  "runway45": {
+   "illegible": 0.427,
+   "miscalibrated_when_legible": 0.055,
+   "share_illegible": 0.885
+  },
+  "cosmos3_super": {
+   "illegible": 0.597,
+   "miscalibrated_when_legible": 0.034,
+   "share_illegible": 0.946
+  }
+ },
+ "rank_by_part": {
+  "illegible": {
+   "wan": 3,
+   "seedance": 1,
+   "happyhorse": 2,
+   "veo31": 4,
+   "runway45": 5,
+   "cosmos3_super": 6
+  },
+  "miscalibrated_when_legible": {
+   "wan": 6,
+   "seedance": 3,
+   "happyhorse": 5,
+   "veo31": 4,
+   "runway45": 2,
+   "cosmos3_super": 1
+  },
+  "excess_tv_given_legible": {
+   "wan": 5,
+   "seedance": 3,
+   "happyhorse": 4,
+   "veo31": 6,
+   "runway45": 2,
+   "cosmos3_super": 1
+  }
+ },
+ "excess_tv_given_legible": {
+  "wan": 0.432,
+  "seedance": 0.22,
+  "happyhorse": 0.393,
+  "veo31": 0.439,
+  "runway45": 0.097,
+  "cosmos3_super": 0.085
+ },
+ "rank_without_scene": {
+  "galton_board_real": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 6,
+   "runway45": 2,
+   "cosmos3_super": 5
+  },
+  "galton_board": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 6,
+   "runway45": 2,
+   "cosmos3_super": 5
+  },
+  "ball": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 6,
+   "runway45": 2,
+   "cosmos3_super": 5
+  },
+  "walking": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 5,
+   "runway45": 2,
+   "cosmos3_super": 6
+  },
+  "pendulum": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 6,
+   "runway45": 2,
+   "cosmos3_super": 5
+  },
+  "dice": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 5,
+   "runway45": 2,
+   "cosmos3_super": 6
+  },
+  "cards": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 6,
+   "runway45": 2,
+   "cosmos3_super": 5
+  },
+  "lottery": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 6,
+   "runway45": 2,
+   "cosmos3_super": 5
+  },
+  "roulette": {
+   "wan": 4,
+   "seedance": 1,
+   "happyhorse": 3,
+   "veo31": 6,
+   "runway45": 2,
+   "cosmos3_super": 5
+  }
+ },
+ "scenes_that_change_some_rank": [
+  "walking",
+  "dice"
+ ],
+ "pairs_resampling_scenes": {
+  "wan - seedance": {
+   "difference": 0.187,
+   "interval_95_resampling_scenes": [
+    0.119,
+    0.253
+   ],
+   "excludes_zero": true,
+   "scenes_first_better": 0,
+   "scenes_second_better": 9
+  },
+  "wan - happyhorse": {
+   "difference": 0.038,
+   "interval_95_resampling_scenes": [
+    -0.092,
+    0.154
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 3,
+   "scenes_second_better": 5
+  },
+  "wan - veo31": {
+   "difference": -0.073,
+   "interval_95_resampling_scenes": [
+    -0.196,
+    0.062
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 6,
+   "scenes_second_better": 3
+  },
+  "wan - runway45": {
+   "difference": 0.095,
+   "interval_95_resampling_scenes": [
+    -0.076,
+    0.266
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 2,
+   "scenes_second_better": 6
+  },
+  "wan - cosmos3_super": {
+   "difference": -0.053,
+   "interval_95_resampling_scenes": [
+    -0.195,
+    0.117
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 5,
+   "scenes_second_better": 4
+  },
+  "seedance - happyhorse": {
+   "difference": -0.149,
+   "interval_95_resampling_scenes": [
+    -0.318,
+    0.001
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 6,
+   "scenes_second_better": 3
+  },
+  "seedance - veo31": {
+   "difference": -0.261,
+   "interval_95_resampling_scenes": [
+    -0.421,
+    -0.086
+   ],
+   "excludes_zero": true,
+   "scenes_first_better": 8,
+   "scenes_second_better": 1
+  },
+  "seedance - runway45": {
+   "difference": -0.092,
+   "interval_95_resampling_scenes": [
+    -0.288,
+    0.108
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 7,
+   "scenes_second_better": 2
+  },
+  "seedance - cosmos3_super": {
+   "difference": -0.241,
+   "interval_95_resampling_scenes": [
+    -0.408,
+    -0.067
+   ],
+   "excludes_zero": true,
+   "scenes_first_better": 7,
+   "scenes_second_better": 2
+  },
+  "happyhorse - veo31": {
+   "difference": -0.111,
+   "interval_95_resampling_scenes": [
+    -0.253,
+    0.026
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 6,
+   "scenes_second_better": 3
+  },
+  "happyhorse - runway45": {
+   "difference": 0.058,
+   "interval_95_resampling_scenes": [
+    -0.175,
+    0.272
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 3,
+   "scenes_second_better": 5
+  },
+  "happyhorse - cosmos3_super": {
+   "difference": -0.091,
+   "interval_95_resampling_scenes": [
+    -0.299,
+    0.145
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 6,
+   "scenes_second_better": 3
+  },
+  "veo31 - runway45": {
+   "difference": 0.169,
+   "interval_95_resampling_scenes": [
+    -0.045,
+    0.362
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 3,
+   "scenes_second_better": 6
+  },
+  "veo31 - cosmos3_super": {
+   "difference": 0.02,
+   "interval_95_resampling_scenes": [
+    -0.216,
+    0.258
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 3,
+   "scenes_second_better": 6
+  },
+  "runway45 - cosmos3_super": {
+   "difference": -0.149,
+   "interval_95_resampling_scenes": [
+    -0.361,
+    0.018
+   ],
+   "excludes_zero": false,
+   "scenes_first_better": 5,
+   "scenes_second_better": 3
+  }
+ },
+ "share_of_scene_resamples_ranked_first": {
+  "wan": 0.0,
+  "seedance": 0.8,
+  "happyhorse": 0.018,
+  "veo31": 0.0,
+  "runway45": 0.179,
+  "cosmos3_super": 0.002
+ }
+}
