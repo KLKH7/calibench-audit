@@ -1,0 +1,50 @@
+{
+ "mirror": {
+  "train_seed": 10,
+  "training_share_right": 0.254,
+  "sample_steps": 30,
+  "runs": [
+   0.233,
+   0.233,
+   0.239,
+   0.228,
+   0.241
+  ],
+  "pooled_share_right": 0.2348,
+  "pooled_interval_95": [
+   0.2266,
+   0.2432
+  ],
+  "legible": 9991
+ },
+ "steps": [
+  {
+   "train_seed": 10,
+   "sample_steps": 100,
+   "runs": [
+    0.745,
+    0.748
+   ],
+   "pooled_share_right": 0.7468,
+   "pooled_interval_95": [
+    0.7331,
+    0.7601
+   ],
+   "legible": 3993
+  },
+  {
+   "train_seed": 11,
+   "sample_steps": 100,
+   "runs": [
+    0.756,
+    0.753
+   ],
+   "pooled_share_right": 0.7546,
+   "pooled_interval_95": [
+    0.741,
+    0.7677
+   ],
+   "legible": 3989
+  }
+ ]
+}
