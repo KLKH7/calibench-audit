@@ -1,0 +1,307 @@
+{
+ "legible_scenes_rho_at_least_0.8": {
+  "scenes": [
+   "ball",
+   "walking",
+   "dice"
+  ],
+  "mean_excess_tv": {
+   "wan": {
+    "value": 0.319,
+    "interval_95": [
+     0.231,
+     0.412
+    ]
+   },
+   "seedance": {
+    "value": 0.186,
+    "interval_95": [
+     0.11,
+     0.294
+    ]
+   },
+   "happyhorse": {
+    "value": 0.248,
+    "interval_95": [
+     0.211,
+     0.352
+    ]
+   },
+   "veo31": {
+    "value": 0.482,
+    "interval_95": [
+     0.424,
+     0.534
+    ]
+   },
+   "runway45": {
+    "value": 0.098,
+    "interval_95": [
+     0.045,
+     0.218
+    ]
+   },
+   "cosmos3_super": {
+    "value": 0.019,
+    "interval_95": [
+     0.002,
+     0.155
+    ]
+   }
+  },
+  "pairs": {
+   "wan - seedance": [
+    0.133,
+    -0.007,
+    0.246
+   ],
+   "wan - happyhorse": [
+    0.071,
+    -0.072,
+    0.161
+   ],
+   "wan - veo31": [
+    -0.163,
+    -0.266,
+    -0.054
+   ],
+   "wan - runway45": [
+    0.221,
+    0.067,
+    0.319
+   ],
+   "wan - cosmos3_super": [
+    0.3,
+    0.129,
+    0.365
+   ],
+   "seedance - happyhorse": [
+    -0.062,
+    -0.19,
+    0.038
+   ],
+   "seedance - veo31": [
+    -0.296,
+    -0.388,
+    -0.173
+   ],
+   "seedance - runway45": [
+    0.088,
+    -0.053,
+    0.199
+   ],
+   "seedance - cosmos3_super": [
+    0.167,
+    0.009,
+    0.249
+   ],
+   "happyhorse - veo31": [
+    -0.234,
+    -0.291,
+    -0.112
+   ],
+   "happyhorse - runway45": [
+    0.15,
+    0.037,
+    0.26
+   ],
+   "happyhorse - cosmos3_super": [
+    0.229,
+    0.098,
+    0.308
+   ],
+   "veo31 - runway45": [
+    0.384,
+    0.248,
+    0.455
+   ],
+   "veo31 - cosmos3_super": [
+    0.463,
+    0.313,
+    0.499
+   ],
+   "runway45 - cosmos3_super": [
+    0.079,
+    -0.062,
+    0.171
+   ]
+  }
+ },
+ "legible_scenes_rho_at_least_0.5": {
+  "scenes": [
+   "ball",
+   "walking",
+   "dice"
+  ],
+  "mean_excess_tv": {
+   "wan": {
+    "value": 0.319,
+    "interval_95": [
+     0.227,
+     0.41
+    ]
+   },
+   "seedance": {
+    "value": 0.186,
+    "interval_95": [
+     0.109,
+     0.293
+    ]
+   },
+   "happyhorse": {
+    "value": 0.248,
+    "interval_95": [
+     0.213,
+     0.351
+    ]
+   },
+   "veo31": {
+    "value": 0.482,
+    "interval_95": [
+     0.424,
+     0.531
+    ]
+   },
+   "runway45": {
+    "value": 0.098,
+    "interval_95": [
+     0.043,
+     0.218
+    ]
+   },
+   "cosmos3_super": {
+    "value": 0.019,
+    "interval_95": [
+     0.001,
+     0.156
+    ]
+   }
+  },
+  "pairs": {
+   "wan - seedance": [
+    0.133,
+    -0.015,
+    0.247
+   ],
+   "wan - happyhorse": [
+    0.071,
+    -0.074,
+    0.157
+   ],
+   "wan - veo31": [
+    -0.163,
+    -0.269,
+    -0.057
+   ],
+   "wan - runway45": [
+    0.221,
+    0.066,
+    0.315
+   ],
+   "wan - cosmos3_super": [
+    0.3,
+    0.124,
+    0.366
+   ],
+   "seedance - happyhorse": [
+    -0.062,
+    -0.192,
+    0.039
+   ],
+   "seedance - veo31": [
+    -0.296,
+    -0.386,
+    -0.172
+   ],
+   "seedance - runway45": [
+    0.088,
+    -0.055,
+    0.2
+   ],
+   "seedance - cosmos3_super": [
+    0.167,
+    0.007,
+    0.247
+   ],
+   "happyhorse - veo31": [
+    -0.234,
+    -0.293,
+    -0.114
+   ],
+   "happyhorse - runway45": [
+    0.15,
+    0.037,
+    0.262
+   ],
+   "happyhorse - cosmos3_super": [
+    0.229,
+    0.098,
+    0.307
+   ],
+   "veo31 - runway45": [
+    0.384,
+    0.25,
+    0.457
+   ],
+   "veo31 - cosmos3_super": [
+    0.463,
+    0.311,
+    0.501
+   ],
+   "runway45 - cosmos3_super": [
+    0.079,
+    -0.063,
+    0.171
+   ]
+  }
+ },
+ "judge": {
+  "mntv": {
+   "wan": {
+    "published": 0.578,
+    "with_judge_error_95": [
+     0.539,
+     0.59
+    ]
+   },
+   "seedance": {
+    "published": 0.391,
+    "with_judge_error_95": [
+     0.369,
+     0.422
+    ]
+   },
+   "happyhorse": {
+    "published": 0.54,
+    "with_judge_error_95": [
+     0.504,
+     0.557
+    ]
+   },
+   "veo31": {
+    "published": 0.651,
+    "with_judge_error_95": [
+     0.599,
+     0.654
+    ]
+   },
+   "runway45": {
+    "published": 0.483,
+    "with_judge_error_95": [
+     0.44,
+     0.5
+    ]
+   },
+   "cosmos3_super": {
+    "published": 0.631,
+    "with_judge_error_95": [
+     0.567,
+     0.63
+    ]
+   }
+  },
+  "share_same_full_order": 0.828,
+  "share_same_first": 1.0,
+  "share_same_top_two": 0.999
+ }
+}
