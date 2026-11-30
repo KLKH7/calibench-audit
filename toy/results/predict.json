@@ -1,0 +1,7 @@
+{
+ "true_share_right": 0.75,
+ "final_loss": 0.000224,
+ "rollout_ink_left_vs_a_real_ball": 0.859,
+ "rollout_ink_right_vs_a_real_ball": 0.098,
+ "rollout_outcome_read_by_code": null
+}
