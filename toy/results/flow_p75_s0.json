@@ -1,0 +1,15 @@
+{
+ "clips": 500,
+ "legible": 461,
+ "share_legible": 0.922,
+ "share_right": 0.675,
+ "interval_95": [
+  0.631,
+  0.716
+ ],
+ "true_share_right": 0.75,
+ "train_steps": 4000,
+ "seed": 0,
+ "final_loss": 0.0604,
+ "training_share_right": 0.744
+}
